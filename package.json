@@ -1,0 +1,37 @@
+{
+ "name": "laba-mongo-project",
+  "version": "1.0.0",
+  "description": "Laba REST API for managing phones with MongoDB and Express.js",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "api",
+    "mongodb",
+    "express",
+    "books",
+    "rest"
+  ],
+  "author": "Yermolenko Mike",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "mongodb": "^6.19.0",
+    "mongoose": "^8.18.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/arthyrych/MiniBooksLibAPI.git"
+  }
+}
